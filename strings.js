@@ -30,3 +30,14 @@ console.log(filename.startsWith("report"));
 console.log(filename.startsWith("draft"));
 console.log(filename.endsWith(".pdf"));
 console.log(filename.endsWith(".docx"));
+
+//.slice(), .substring()
+//both slice and substring cut out a piece of a string. You tell them where to start and where to stop. The character at the stop position is NOT included
+
+const extractExample = "Esther"
+console.log(extractExample.slice(0, 3))
+console.log(extractExample.slice(3))
+console.log(extractExample.slice(-3))
+console.log(extractExample.substring(0, 3))
+console.log(extractExample.substring(3))
+console.log(extractExample.substring(-3))
